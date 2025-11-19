@@ -1,0 +1,35 @@
+##PORTFOLIO HOME PAGE ##mhausler.portfolio/home ??
+
+<!DOCTYPE html>
+<html>
+<body> 
+<title>The Professional Portfolio of Mayson Hausler</title>
+
+<div id=”title”>
+  <h1>Mayson Hausler: Professional Portfolio</h1>
+</div>
+
+<div id=”introduction”>	
+  <p>     I am a young professional pursuing a career which supports community and civic engagement in central, urban public libraries. I believe advancing the <strong> project of creating a welcome environment of the library for community members </strong> is of the utmost importance in public library spaces. </p> 
+  <br>
+  <p>    This project includes focus on my professional training and development to ensure incoming patrons receive quality services which inspire their return, and the project should also focus on encouraging engagement with patrons-to-be. </p>
+  <br> 
+  <p>     My professional portfolio outlines experiences I’ve curated, trainings I’ve accomplished, and projects I’ve led and designed. In addition, this portfolio provides examples of technological skills: this website was designed from the ground-up using HTML and CSS, designs of mine are included on all infographics, and a variety of softwares were used to create and curate the content in this portfolio. I used the Adobe Creative Suite, Canva, Google Suite, or Microsoft Office to create the documents linked and included in my site, and I have included design technologies for each document. </p>
+  <br> 
+  <p>     As you review the content and consider possible impacts at your public library institution, please consider the thought and care taken into each listed document and this portfolio as well - I will be more than delighted to dedicate my thought and attention to your public library organization, too. </p>
+</div>
+
+<div id=”navigator”>
+  <p>    I have created a number of designs: including infographics, programs, and workshops to support my professional goals. <p> 
+  <ul>
+  <li><a href=“LINK TO PAGE OF Infographics internal link”> Infographics</a></li>
+  <li><a href=“LINK TO PAGE OF PROGRAMS internal link”>Programs</a></li>
+  <li><a href=“LINK TO PAGE OF Workshops internal link”>Workshops</a></li>
+  </ul>
+</div>
+
+<div id ="resume_link">
+  <p>    If you'd like to further review my skills and qualifications, please review my <a href=“LINK TO PAGE OF Infographics internal link”>Resume</a>.</p>
+</div>
+</body>
+</html>
